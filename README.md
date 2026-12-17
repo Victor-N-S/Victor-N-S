@@ -31,11 +31,11 @@
 ## <img src="profile/title-stack.svg" width="880" alt="04 / Tecnologias" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=powerbi,mysql,py,js,ts,html,css,cloudflare,git,github,aws,vscode&theme=dark&perline=12" alt="Power BI, MySQL, Python, JavaScript, TypeScript, HTML, CSS, Cloudflare, Git, GitHub, AWS e VS Code" />
+  <img src="https://skillicons.dev/icons?i=powerbi,py,js,ts,html,css,cloudflare,git,github,aws,vscode&theme=dark&perline=11" alt="Power BI, Python, JavaScript, TypeScript, HTML, CSS, Cloudflare, Git, GitHub, AWS e VS Code" />
 </p>
 
 ◆ **DADOS E BI**<br>
-<kbd>Power BI</kbd> <kbd>DAX</kbd> <kbd>Power Query</kbd> <kbd>SQL</kbd> <kbd>MySQL</kbd> <kbd>Excel</kbd> <kbd>ETL</kbd>
+<kbd>Power BI</kbd> <kbd>DAX</kbd> <kbd>Power Query</kbd> <kbd>Excel</kbd> <kbd>ETL</kbd>
 
 ◆ **DESENVOLVIMENTO**<br>
 <kbd>Python</kbd> <kbd>JavaScript</kbd> <kbd>TypeScript</kbd> <kbd>HTML</kbd> <kbd>CSS</kbd>
