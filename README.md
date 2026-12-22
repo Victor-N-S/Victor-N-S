@@ -28,6 +28,8 @@
 
 <p align="center"><img src="profile/painel-demo.webp" width="880" alt="Demonstração do Painel de Qualidade R2T com dados fictícios e ocultos" /><br><sub>Painel de Qualidade R2T em funcionamento (números fictícios, nomes ocultos).</sub></p>
 
+<p align="center"><a href="https://github.com/Victor-N-S/ERP-Multiempresa"><img src="profile/erp-demo.webp" width="880" alt="Demonstração do ERP Multiempresa com dados fictícios" /></a><br><sub>ERP Multiempresa: interface em funcionamento (dados fictícios).</sub></p>
+
 <p align="center"><sub>🔒 Repositórios privados: contêm dados reais da operação.</sub></p>
 
 ## <img src="profile/title-stack.svg" width="880" alt="04 / Tecnologias" />
