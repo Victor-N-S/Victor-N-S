@@ -26,6 +26,8 @@
   <img src="profile/project-slot.svg" width="49%" alt="Chegada ao Slot" />
 </p>
 
+<p align="center"><img src="profile/painel-demo.webp" width="880" alt="Demonstração do Painel de Qualidade R2T com dados fictícios e ocultos" /><br><sub>Painel de Qualidade R2T em funcionamento (números fictícios, nomes ocultos).</sub></p>
+
 <p align="center"><sub>🔒 Repositórios privados: contêm dados reais da operação.</sub></p>
 
 ## <img src="profile/title-stack.svg" width="880" alt="04 / Tecnologias" />
