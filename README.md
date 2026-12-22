@@ -22,7 +22,7 @@
 <p align="center">
   <img src="profile/project-qualidade.svg" width="49%" alt="Painel de Qualidade R2T" />
   <a href="https://app.powerbi.com/view?r=eyJrIjoiYmRmMzQ2YjktNzczNi00OGNhLWI0MjAtYWE2MWRjMjJmYjI1IiwidCI6IjE5Njk4OWM4LWZkNmUtNGExYS1iNjI4LTlkYWJlZWYwYzU5YyJ9"><img src="profile/project-powerbi.svg" width="49%" alt="Painéis Power BI" /></a>
-  <img src="profile/project-erp.svg" width="49%" alt="ERP Multiempresa" />
+  <a href="https://github.com/Victor-N-S/ERP-Multiempresa"><img src="profile/project-erp.svg" width="49%" alt="ERP Multiempresa (código aberto)" /></a>
   <img src="profile/project-slot.svg" width="49%" alt="Chegada ao Slot" />
 </p>
 
